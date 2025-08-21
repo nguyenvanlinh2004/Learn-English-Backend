@@ -17,7 +17,7 @@ export class UsersController {
   }
 
   @Post()
-  async create(@Body() body: { name: string; email: string; password: string }): Promise<User> {
+  async create(@Body() body: { name: string; email: string; password: string ,role: "student" | "teacher" | "admin"}): Promise<User> {
     return this.usersService.create(body);
   }
 }

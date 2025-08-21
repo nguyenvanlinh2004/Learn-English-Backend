@@ -2,7 +2,6 @@ import { IsEmail, IsEnum, IsNotEmpty, IsOptional, MinLength } from '@nestjs/clas
 
 export class CreateUserDto {
   @IsNotEmpty()
-  username: string;
 
   @IsNotEmpty()
   name: string;
